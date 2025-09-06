@@ -1,0 +1,4 @@
+# OpenAPI基础插件依赖声明
+fastapi>=0.104.0
+python-dotenv>=1.0.0
+pydantic>=2.0.0

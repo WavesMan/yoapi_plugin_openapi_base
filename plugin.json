@@ -1,0 +1,9 @@
+{
+  "name": "yoapi_plugin_openapi_base",
+  "version": "0.1.0",
+  "description": "OpenAPI基础功能插件，提供标准化的API文档、响应格式和工具函数",
+  "author": "WaveYo Team",
+  "priority": 90,
+  "dependencies": ["yoapi_plugin_log"],
+  "tags": ["openapi", "api", "documentation", "swagger", "rest"]
+}
